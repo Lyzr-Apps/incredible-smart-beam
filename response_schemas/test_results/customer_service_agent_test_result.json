@@ -1,0 +1,28 @@
+{
+  "agent_name": "Customer Service Agent",
+  "agent_id": "698b6c174e6229bc79a7998d",
+  "test_message": "I need help with my account",
+  "expected_purpose": "FAQ and customer service assistant that searches a knowledge base to answer customer inquiries about business hours, policies, account information, etc.",
+  "timestamp": "2026-02-10T17:35:26.174906",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "summary": "Customer requested help with their account.",
+      "data": {
+        "answer": "For assistance with your account, please contact our support team directly, as we are unable to address account-specific questions here for security reasons.",
+        "category": "Account",
+        "confidence": "high",
+        "needs_escalation": false,
+        "escalation_reason": "",
+        "follow_up_suggestion": "Is there anything else I can help you with today?"
+      }
+    },
+    "metadata": {
+      "agent_name": "Customer Service Agent",
+      "timestamp": "2023-07-04T19:02:30Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"summary\": \"Customer requested help with their account.\",\n    \"data\": {\n      \"answer\": \"For assistance with your account, please contact our support team directly, as we are unable to address account-specific questions here for security reasons.\",\n      \"category\": \"Account\",\n      \"confidence\": \"high\",\n      \"needs_escalation\": false,\n      \"escalation_reason\": \"\",\n      \"follow_up_suggestion\": \"Is there anything else I can help you with today?\"\n    }\n  },\n  \"metadata\": {\"agent_name\": \"Customer Service Agent\", \"timestamp\": \"2023-07-04T19:02:30Z\"}\n}"
+}

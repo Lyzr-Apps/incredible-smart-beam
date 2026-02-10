@@ -1,0 +1,116 @@
+{
+  "agent_name": "Customer Service Agent",
+  "agent_id": "698b6c174e6229bc79a7998d",
+  "tests": [
+    {
+      "input": "What are your business hours?",
+      "response": {
+        "status": "error",
+        "result": {
+          "summary": "Business hours information not found in the knowledge base.",
+          "data": {
+            "answer": "I'm sorry, I couldn't find information about our business hours in the available knowledge base. Please contact our support team directly for the most accurate details.",
+            "category": "Business Hours",
+            "confidence": "low",
+            "needs_escalation": true,
+            "escalation_reason": "Business hours information is not present in the knowledge base.",
+            "follow_up_suggestion": "Would you like assistance connecting with our support team for this information?"
+          }
+        },
+        "metadata": {
+          "agent_name": "Customer Service Agent",
+          "timestamp": "2024-06-20T21:03:35Z"
+        }
+      },
+      "status": "PASS",
+      "field_types": {
+        "status": "string",
+        "result.summary": "string",
+        "result.data.answer": "string",
+        "result.data.category": "string",
+        "result.data.confidence": "string",
+        "result.data.needs_escalation": "boolean",
+        "result.data.escalation_reason": "string",
+        "result.data.follow_up_suggestion": "string",
+        "metadata.agent_name": "string",
+        "metadata.timestamp": "string"
+      }
+    },
+    {
+      "input": "What is your return policy?",
+      "response": {
+        "status": "error",
+        "result": {
+          "summary": "Return policy information is not available.",
+          "data": {
+            "answer": "I'm sorry, I couldn't locate any information about our return policy at this time. For details about returns, please contact our customer support team directly for assistance.",
+            "category": "Policy",
+            "confidence": "low",
+            "needs_escalation": true,
+            "escalation_reason": "No return policy details are present in the knowledge base.",
+            "follow_up_suggestion": "Would you like the contact information for our customer support team?"
+          }
+        },
+        "metadata": {
+          "agent_name": "Customer Service Agent",
+          "timestamp": "2024-06-18T16:15:52Z"
+        }
+      },
+      "status": "PASS",
+      "field_types": {
+        "status": "string",
+        "result.summary": "string",
+        "result.data.answer": "string",
+        "result.data.category": "string",
+        "result.data.confidence": "string",
+        "result.data.needs_escalation": "boolean",
+        "result.data.escalation_reason": "string",
+        "result.data.follow_up_suggestion": "string",
+        "metadata.agent_name": "string",
+        "metadata.timestamp": "string"
+      }
+    },
+    {
+      "input": "I need help with my account",
+      "response": {
+        "status": "success",
+        "result": {
+          "summary": "Customer requested help with their account.",
+          "data": {
+            "answer": "For assistance with your account, please contact our support team directly, as we are unable to address account-specific questions here for security reasons.",
+            "category": "Account",
+            "confidence": "high",
+            "needs_escalation": false,
+            "escalation_reason": "",
+            "follow_up_suggestion": "Is there anything else I can help you with today?"
+          }
+        },
+        "metadata": {
+          "agent_name": "Customer Service Agent",
+          "timestamp": "2023-07-04T19:02:30Z"
+        }
+      },
+      "status": "PASS",
+      "field_types": {
+        "status": "string",
+        "result.summary": "string",
+        "result.data.answer": "string",
+        "result.data.category": "string",
+        "result.data.confidence": "string",
+        "result.data.needs_escalation": "boolean",
+        "result.data.escalation_reason": "string",
+        "result.data.follow_up_suggestion": "string",
+        "metadata.agent_name": "string",
+        "metadata.timestamp": "string"
+      }
+    }
+  ],
+  "overall_status": "PASS",
+  "test_timestamp": "2026-02-10T00:00:00Z",
+  "summary": {
+    "total_tests": 3,
+    "passed": 3,
+    "failed": 0,
+    "notes": "All 3 tests returned valid JSON with correct structure. Tests 1 and 2 returned status 'error' because the knowledge base lacks business hours and return policy data, but the response schema is fully correct. Test 3 returned status 'success'. All fields match expected types."
+  }
+}

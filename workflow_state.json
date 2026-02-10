@@ -1,0 +1,12 @@
+{
+  "agents": [
+    {
+      "name": "Customer Service Agent",
+      "agent_id": "698b6c174e6229bc79a7998d",
+      "type": "single",
+      "has_knowledge_base": true,
+      "rag_id": "698b6c05bc05ca46d0932751",
+      "rag_name": "customerservicekbiof7"
+    }
+  ]
+}
